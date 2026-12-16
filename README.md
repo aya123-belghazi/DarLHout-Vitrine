@@ -15,11 +15,11 @@ Dar L'Hout est un site vitrine qui présente l'ambiance du restaurant, son histo
 <table>
   <tr>
     <td><img src="screenshots/01-accueil.png" alt="Page d'accueil" width="400"></td>
-    <td><img src="screenshots/02-accueil-arabe.png" alt="Page d'accueil en arabe" width="400"></td>
+    <td><img src="screenshots/02-accueil-anglais.png" alt="Page d'accueil en anglais" width="400"></td>
   </tr>
   <tr>
     <td align="center">Accueil</td>
-    <td align="center">Accueil en arabe</td>
+    <td align="center">Accueil en anglais</td>
   </tr>
   <tr>
     <td><img src="screenshots/05-menu.png" alt="La carte du restaurant" width="400"></td>
@@ -109,7 +109,7 @@ WordPress · Elementor · WPForms · GTranslate · Yoast SEO
 **BELGHAZI Aya** — Développeuse Full Stack
 
 - LinkedIn : [linkedin.com/in/aya-belghazi](https://linkedin.com/in/aya-belghazi/)
-- E-mail : belghaziaya92@gmail.com
+- E-mail : ayabelghazi263@gmail.com
 
 ---
 
